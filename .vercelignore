@@ -1,0 +1,18 @@
+# File yang tidak ikut diunggah saat deploy ke Vercel.
+# Folder apps/mobile tetap diunggah (hanya sumbernya) karena bagian dari npm workspaces.
+node_modules
+**/node_modules
+**/.next
+**/.expo
+apps/mobile/android
+apps/mobile/ios
+apps/mobile/dist
+supabase/dist
+supabase/.temp
+supabase/.branches
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+*.tsbuildinfo

@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Sekolahku",
+    "slug": "sekolahku",
+    "scheme": "sekolahku",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "id.sekolahku.app"
+    },
+    "android": {
+      "package": "id.sekolahku.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ]
+  }
+}
